@@ -2,6 +2,8 @@
 
 > **Deterministic product intelligence for messy industrial catalogs.**
 
+**Live Demo:** [https://rishav-raj-genx.github.io/Traveller/](https://rishav-raj-genx.github.io/Traveller/)
+
 TRAVELER is a browser-based data enrichment tool built for the **Hack2Skill Unilog "AI-Powered Product Intelligence for Industrial Commerce"** challenge. It turns a minimal six-column industrial catalog feed into a structured **252-column Unilog delivery record**, with every transformation visible and every uncertain result routed for human review.
 
 No backend. No data upload. No invented certainty.
@@ -28,15 +30,15 @@ The pipeline is deterministic and rule-grounded. It does not claim knowledge tha
 
 ## Features
 
-- 📥 **CSV intake** - browse for a file or drag and drop a catalog into the dashboard.
-- 🧭 **Real-time routing dashboard** - watch each batch move through Clean, Identify, Extract, Generate, and Validate stages.
-- 📊 **Batch metrics** - see rows processed, brands identified, sizes extracted, rows needing review, and source-verified records.
-- 🃏 **Traveler Cards** - search and filter processed rows by all, passed, needs review, or source-verified status. Open a card for its detailed routing record and notes.
-- 🎯 **Confidence scoring** - explicit brands receive full confidence; recognized heuristic candidates receive a lower score; unsupported values remain unresolved.
-- 📐 **Native extraction** - isolates common sizes such as `1/2 x 18`, pack quantities such as `6pc`, `50pk`, or `12 pack`, and generic product types such as sanding belts, discs, valves, and bearings.
-- 🧾 **Exact 252-column export** - download `Unilog_Delivery_Format_Output.csv` with one output row per input part and the delivery header defined by the application.
-- 🔒 **Privacy by architecture** - parsing and enrichment happen in the browser. Catalog contents are not sent to an application server.
-- 🧪 **Honest blanks** - taxonomy, LOV, brand master, UOM, imagery, warranty, and other unsupported fields are intentionally left blank instead of guessed.
+- **CSV intake** - browse for a file or drag and drop a catalog into the dashboard.
+- **Real-time routing dashboard** - watch each batch move through Clean, Identify, Extract, Generate, and Validate stages.
+- **Batch metrics** - see rows processed, brands identified, sizes extracted, rows needing review, and source-verified records.
+- **Traveler Cards** - search and filter processed rows by all, passed, needs review, or source-verified status. Open a card for its detailed routing record and notes.
+- **Confidence scoring** - explicit brands receive full confidence; recognized heuristic candidates receive a lower score; unsupported values remain unresolved.
+- **Native extraction** - isolates common sizes such as `1/2 x 18`, pack quantities such as `6pc`, `50pk`, or `12 pack`, and generic product types such as sanding belts, discs, valves, and bearings.
+- **Exact 252-column export** - download `Unilog_Delivery_Format_Output.csv` with one output row per input part and the delivery header defined by the application.
+- **Privacy by architecture** - parsing and enrichment happen in the browser. Catalog contents are not sent to an application server.
+- **Honest blanks** - taxonomy, LOV, brand master, UOM, imagery, warranty, and other unsupported fields are intentionally left blank instead of guessed.
 
 ## Architecture & Tech Stack
 
@@ -118,11 +120,11 @@ These omissions are surfaced in the UI so downstream users can distinguish "not 
 
 ## Future Roadmap
 
-- 🚀 Add a backend API for taxonomy, LOV, UOM, brand, and manufacturer master lists.
-- 🔍 Add authenticated source connectors for manufacturer pages and catalog documents.
-- ⚙️ Scale batch processing for larger catalogs with background jobs and progress persistence.
-- ✅ Add schema validation, import diagnostics, and downloadable review corrections.
-- 🧠 Preserve deterministic rules as the default while making any future AI assistance evidence-bound, explainable, and human-auditable.
+- Add a backend API for taxonomy, LOV, UOM, brand, and manufacturer master lists.
+- Add authenticated source connectors for manufacturer pages and catalog documents.
+- Scale batch processing for larger catalogs with background jobs and progress persistence.
+- Add schema validation, import diagnostics, and downloadable review corrections.
+- Preserve deterministic rules as the default while making any future AI assistance evidence-bound, explainable, and human-auditable.
 
 ## Hackathon Context
 
